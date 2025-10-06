@@ -1,0 +1,153 @@
+/* ice2.css - cleaned and fixed */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdf6f0;
+  color: #333;
+}
+
+header {
+  background: #ffb6c1;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.logo-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 20px 0;
+}
+
+.logo-heading .logo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav a {
+  color: #070707;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff0f5;
+}
+
+.flavors {
+  text-align: center;
+  font-family: 'Lucida Handwriting', Cursive;
+}
+
+.slider-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.flavor-list {
+  display: flex;
+  gap: 50px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 50px 20px;
+}
+
+.flavor-card {
+  flex: 0 0 auto;
+  background: #fff0f5;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.flavor-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.slide-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ff69b4;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1000;
+  border-radius: 50%;
+  opacity: 0.8;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.slide-btn:hover {
+  opacity: 1;
+}
+
+.slide-btn.left { left: 10px; }
+.slide-btn.right { right: 10px; }
+
+.contact { padding: 40px 20px; background: #ffefef; text-align: center; }
+
+form { max-width: 400px; margin: 0 auto; display: flex; flex-direction: column; }
+
+input, textarea { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+
+.hero, .menu, .cart, .about { padding: 20px; text-align: center; }
+
+.menu-items { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+
+.item { background: #fff0f5; padding: 15px; border-radius: 10px; width: 200px; text-align: center; }
+
+.item img { width: 100%; height: auto; border-radius: 8px; }
+
+button { padding: 10px; background: #ff69b4; color: white; border: none; cursor: pointer; font-size: 16px; }
+
+footer { text-align: center; padding: 20px; background: #ff69b4; color: white; }
+
+/* Updated Dessert Slider */
+.dessert-slider {
+  display: flex;
+  justify-content: center; /* centers items horizontally */
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.dessert-category {
+  text-decoration: none;
+  background-color: #f9c4d2;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #333;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.dessert-category:hover {
+  background-color: #f4a0b6;
+}
