@@ -1,5 +1,6 @@
 🧁 Project Title: Frozen Bliss – Online Ice Cream Parlour
 
+<img width="642" height="161" alt="frozen bliss" src="https://github.com/user-attachments/assets/20ee0b33-f89f-4e18-94f2-a8e9144a90f9" />
 
 📌 Project Description:
 
@@ -33,13 +34,13 @@ Homepage with Featured Products
 
 Interactive Ice Cream Menu (flavours, sizes, prices)
 
-Add to Cart & Checkout System
+<img width="1868" height="870" alt="Screenshot 2025-10-06 213135" src="https://github.com/user-attachments/assets/89abc2c5-d1c0-4607-9f60-f12125ce2837" />
 
-User Registration and Login
+Add to Cart System
 
-Order Management System
+Order Management System<img width="1872" height="913" alt="Screenshot 2025-10-06 213308" src="https://github.com/user-attachments/assets/9a958a5c-65d2-4ad5-bccf-30e030d12c24" />
 
-Admin Dashboard (Add/edit/delete products, view orders)
+Admin Dashboard (Add, view orders)
 
 Responsive Design (Works on both desktop and mobile)
 
